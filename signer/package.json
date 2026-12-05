@@ -17,7 +17,7 @@
     "@projectx-social/policy": "1.0.1",
     "@projectx-social/sdk": "1.0.1",
     "@projectx-social/signer": "1.0.1",
-    "zod": "4.5.4"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@projectx-social/agent": "1.0.1",
